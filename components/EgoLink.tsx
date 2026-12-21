@@ -84,6 +84,12 @@ const myLinks: Array<MyLink> = [
     url: "https://bsky.app/profile/motttey.bsky.social",
     flex: 6,
   },
+  {
+    title: "Note",
+    src: fetchUrl("129505660"),
+    url: "https://note.com/mt_tg",
+    flex: 6,
+  },
 ];
 
 // リンクの配列を偶数行ごとにパターンに分割する
