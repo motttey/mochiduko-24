@@ -9,7 +9,7 @@ import useSWR from "swr";
 
 import { pixivApiUrl } from "@/app/data/constants";
 import styles from "@/app/page.module.css";
-import { dispatchEventOnCanvas } from "@/app/utils/handleEvent";
+import CanvasClickContainer from "@/components/CanvasClickContainer";
 import { Illust, Tag } from "@/types/api";
 
 const chunkArray = (array: Array<Illust>) => {
@@ -117,10 +117,9 @@ const IllustList: React.FC<{ initialContentsList: Array<Illust> }> = (props: {
     return <div>loading...</div>;
 
   return (
-    <div
+    <CanvasClickContainer
       className={styles.illustContainer}
       id="illustContainer"
-      onClick={dispatchEventOnCanvas}
     >
       <Grid my="lg">
         <Grid.Col>
@@ -200,7 +199,7 @@ const IllustList: React.FC<{ initialContentsList: Array<Illust> }> = (props: {
           );
         }}
       />
-    </div>
+    </CanvasClickContainer>
   );
 };
 

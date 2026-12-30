@@ -87,7 +87,6 @@ export const PlateauTileset: React.FC<PlateauTilesetProps> = ({
 
   useEffect(() => {
     const t = createTiles(path, center);
-    // The renderer must be created after mount and stored to render its group.
     // eslint-disable-next-line @eslint-react/set-state-in-effect, react-hooks/set-state-in-effect
     setTiles(t);
     return () => {

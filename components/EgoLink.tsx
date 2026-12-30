@@ -5,7 +5,7 @@ import React from "react";
 
 import { pixivApiUrl } from "@/app/data/constants";
 import styles from "@/app/page.module.css";
-import { dispatchEventOnCanvas } from "@/app/utils/handleEvent";
+import CanvasClickContainer from "@/components/CanvasClickContainer";
 
 interface MyLink {
   title: string;
@@ -115,10 +115,9 @@ const chunkArray = (array: Array<MyLink>) => {
 const EgoLink: React.FC = () => {
   const groupedLinks = chunkArray(myLinks);
   return (
-    <div
+    <CanvasClickContainer
       id="egoLinkContainer"
       className={styles.egoLinkContainer}
-      onClick={dispatchEventOnCanvas}
     >
       <Grid my="lg">
         <Grid.Col>
@@ -171,7 +170,7 @@ const EgoLink: React.FC = () => {
           ))}
         </div>
       </Grid>
-    </div>
+    </CanvasClickContainer>
   );
 };
 

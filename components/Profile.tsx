@@ -14,14 +14,13 @@ import {
 import React from "react";
 
 import styles from "@/app/page.module.css";
-import { dispatchEventOnCanvas } from "@/app/utils/handleEvent";
+import CanvasClickContainer from "@/components/CanvasClickContainer";
 
 const Profile: React.FC = () => {
   return (
-    <div
+    <CanvasClickContainer
       className={styles.profileContainer}
       id="profileContainer"
-      onClick={dispatchEventOnCanvas}
     >
       <Grid mb="10">
         <Grid.Col>
@@ -107,7 +106,7 @@ const Profile: React.FC = () => {
           </Card>
         </Grid.Col>
       </Grid>
-    </div>
+    </CanvasClickContainer>
   );
 };
 

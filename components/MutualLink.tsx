@@ -5,7 +5,7 @@ import Image from "next/image";
 import React from "react";
 
 import styles from "@/app/page.module.css";
-import { dispatchEventOnCanvas } from "@/app/utils/handleEvent";
+import CanvasClickContainer from "@/components/CanvasClickContainer";
 
 /*
 interface MutualLinkData {
@@ -18,10 +18,9 @@ interface MutualLinkData {
 
 const MutualLink: React.FC = () => {
   return (
-    <div
+    <CanvasClickContainer
       id="mutualLinkContainer"
       className={styles.mutualLinkContainer}
-      onClick={dispatchEventOnCanvas}
     >
       <Grid my="lg">
         <Grid.Col>
@@ -53,7 +52,7 @@ const MutualLink: React.FC = () => {
           </Text>
         </Grid.Col>
       </Grid>
-    </div>
+    </CanvasClickContainer>
   );
 };
 

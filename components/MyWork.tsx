@@ -4,7 +4,7 @@ import { Grid, Box, Divider, Image, Card, Text } from "@mantine/core";
 import React from "react";
 
 import styles from "@/app/page.module.css";
-import { dispatchEventOnCanvas } from "@/app/utils/handleEvent";
+import CanvasClickContainer from "@/components/CanvasClickContainer";
 
 interface MyWorks {
   title: string;
@@ -74,10 +74,9 @@ const worksArray: Array<MyWorks> = [
 
 const MyWork: React.FC = () => {
   return (
-    <div
+    <CanvasClickContainer
       className={styles.worksContainer}
       id="worksContainer"
-      onClick={dispatchEventOnCanvas}
     >
       <Grid my="5">
         <Grid.Col>
@@ -123,7 +122,7 @@ const MyWork: React.FC = () => {
           </Grid.Col>
         ))}
       </Grid>
-    </div>
+    </CanvasClickContainer>
   );
 };
 
