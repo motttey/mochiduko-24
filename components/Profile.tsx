@@ -14,10 +14,15 @@ import {
 import React from "react";
 
 import styles from "@/app/page.module.css";
+import { dispatchEventOnCanvas } from "@/app/utils/handleEvent";
 
 const Profile: React.FC = () => {
   return (
-    <div className={styles.profileContainer} id="profileContainer">
+    <div
+      className={styles.profileContainer}
+      id="profileContainer"
+      onClick={dispatchEventOnCanvas}
+    >
       <Grid mb="10">
         <Grid.Col>
           <Divider
